@@ -1,0 +1,17 @@
+@import url('https://googleapis.com');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    cursor: none;
+    font-family: 'DM Sans', sans-serif !important;
+}
+
+#titulo {
+    text-align: center;
+}
+
+#subtitulo {
+    text-align: center;
+}
