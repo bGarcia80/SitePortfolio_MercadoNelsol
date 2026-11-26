@@ -4,9 +4,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MERCADO NELSOL</title>
+    <meta name="description"
+        content="Mercado Nelsol na Vila Carlina, Mauá. Padaria, hortifrúti, hidráulica e elétrica com atendimento acolhedor perto de você.">
+    <title>Mercado Nelsol | Vila Carlina</title>
 
-    <!-- Links corrigidos com "fonts." -->
+    <!-- Tags Open Graph (WhatsApp, Facebook, Instagram, LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mercado Nelsol">
+    <meta property="og:url" content="https://bgarcia80.github.io/SitePortfolio_MercadoNelsol/">
+    <meta property="og:title" content="Mercado Nelsol | Vila Carlina">
+    <meta property="og:description"
+        content="Padaria, Hortifrúti, Hidráulica e Elétrica perto de você na Vila Carlina, Mauá.">
+    <meta property="og:image" content="https://bgarcia80.github.io/SitePortfolio_MercadoNelsol/assets/img/nelsol.jpg">
+    <meta property="og:image:secure_url"
+        content="https://bgarcia80.github.io/SitePortfolio_MercadoNelsol/assets/img/nelsol.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Tags Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mercado Nelsol | Vila Carlina">
+    <meta name="twitter:description"
+        content="Padaria, Hortifrúti, Hidráulica e Elétrica perto de você na Vila Carlina, Mauá.">
+    <meta name="twitter:image" content="https://bgarcia80.github.io/SitePortfolio_MercadoNelsol/assets/img/nelsol.jpg">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -17,12 +39,177 @@
 </head>
 
 <body>
-    <h1 id="titulo">MERCADO NELSOL</h1>
-    <h2 id="subtitulo">• PADARIA • HORTIFRUTTI • HIDRÁULICA • ELÉTRICA •</h2>
+    <!-- Link de acessibilidade para navegação via teclado -->
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
 
-    <p>teste fonte</p>
+    <header class="animar-entrada">
+        <h1 class="sr-only">Mercado Nelsol - Padaria, Hortifrúti, Hidráulica e Elétrica na Vila Carlina</h1>
+        <img src="./assets/img/nelsolhidraulica.jpg"
+            alt="Faixa Mercado Nelsol: Padaria, Hortifrúti, Hidráulica e Elétrica" class="banner-logo">
 
-    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3653.303831663862!2d-46.4873478237843!3d-23.700841666733016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce6a312b39dfa5%3A0xdb41c3165e0c43d6!2sMercado%20Nelsol!5e0!3m2!1spt-BR!2sbr!4v1795697315950!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <div class="barra-info">
+            <p id="relogio-brasilia" aria-live="off"></p>
+            <button type="button" id="btn-compartilhar"
+                aria-label="Abrir opções para compartilhar o site do Mercado Nelsol">
+                Compartilhar site
+            </button>
+        </div>
+
+        <!-- Navegação rápida e intuitiva -->
+        <nav class="menu-rapido" aria-label="Navegação rápida pelos setores do site">
+            <a href="#sobre">Sobre Nós</a>
+            <a href="#galeria">Fotos do Mercado</a>
+            <a href="#setores">Departamentos</a>
+            <a href="#localizacao">Como Chegar</a>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal">
+        <section id="sobre" class="revelar">
+            <h2>Sinta-se em casa!</h2>
+            <p>Bem-vindo ao <strong>Mercado Nelsol</strong>, o seu ponto de confiança e amizade bem no coração da Vila
+                Carlina.
+                Aqui, cada detalhe é pensado para facilitar a sua rotina: desde o pão quentinho que acaba de sair do
+                forno e as frutas selecionadas do dia, até aquele item de hidráulica ou elétrica que salva um imprevisto
+                em casa.</p>
+            <p class="paragrafo-secundario">Acreditamos no valor do comércio de bairro, onde você é recebido pelo nome,
+                com atenção de verdade, preços justos e a tranquilidade de resolver tudo perto da sua família. Passe por
+                aqui, tome um café com a gente e faça suas compras sem pressa!</p>
+        </section>
+
+        <!-- Slideshow Automático (sem setas e sem bolinhas) -->
+        <section id="galeria" class="revelar" aria-label="Apresentação visual dos setores do Mercado Nelsol">
+            <h2>Conheça Nossos Setores</h2>
+            <p class="secao-intro">Veja um pouco do carinho e da organização que preparamos todos os dias para receber
+                você.</p>
+
+            <div class="slideshow-container" id="slideshow" role="region" aria-roledescription="carrossel"
+                aria-label="Fotos dos setores do mercado">
+                <!-- 2 Imagens do Mercado -->
+                <figure class="slide ativo">
+                    <img src="./assets/img/mercado1.jpg"
+                        alt="Corredores organizados e prateleiras abastecidas do Mercado Nelsol">
+                    <figcaption>Mercado — Variedade completa para abastecer sua despensa</figcaption>
+                </figure>
+                <figure class="slide">
+                    <img src="./assets/img/mercado2.jpg"
+                        alt="Produtos essenciais do dia a dia nas prateleiras do Mercado Nelsol">
+                    <figcaption>Mercado — Tudo o que sua família precisa perto de casa</figcaption>
+                </figure>
+
+                <!-- 2 Imagens da Padaria -->
+                <figure class="slide">
+                    <img src="./assets/img/padaria1.jpg" alt="Pães fresquinhos e dourados da Padaria Mercado Nelsol">
+                    <figcaption>Padaria — Pães quentinhos saindo a toda hora</figcaption>
+                </figure>
+                <figure class="slide">
+                    <img src="./assets/img/padaria2.jpg" alt="Balcão de frios, bolos e doces da Padaria Mercado Nelsol">
+                    <figcaption>Padaria — Bolos caseiros, doces e frios selecionados</figcaption>
+                </figure>
+
+                <!-- 2 Imagens do Hortifrúti -->
+                <figure class="slide">
+                    <img src="./assets/img/hortifruti1.jpg"
+                        alt="Frutas frescas e coloridas no Hortifrúti Mercado Nelsol">
+                    <figcaption>Hortifrúti — Frutas frescas escolhidas com todo cuidado</figcaption>
+                </figure>
+                <figure class="slide">
+                    <img src="./assets/img/hortifruti2.jpg"
+                        alt="Legumes e verduras frescas no Hortifrúti Mercado Nelsol">
+                    <figcaption>Hortifrúti — Legumes e verduras direto do produtor</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Cards de Setores -->
+        <section id="setores" class="revelar">
+            <h2>Nossos Departamentos</h2>
+            <p class="secao-intro">Confira o que você encontra em cada área da nossa loja:</p>
+
+            <div class="setores-grid">
+                <!-- Card Padaria (Com espaço para preços) -->
+                <article class="card-setor card-padaria">
+                    <h3>Padaria</h3>
+                    <p class="setor-desc">Pães saindo a toda hora, frios fatiados na hora, bolos e delícias para o seu
+                        café da manhã ou da tarde.</p>
+                    <ul class="lista-precos" aria-label="Tabela de preços da Padaria">
+                        <li><span>Pão Francês (kg)</span> <strong>Em breve</strong></li>
+                        <li><span>Item da Padaria 2</span> <strong>Em breve</strong></li>
+                        <li><span>Item da Padaria 3</span> <strong>Em breve</strong></li>
+                    </ul>
+                </article>
+
+                <!-- Card Hortifrúti (Com espaço para preços) -->
+                <article class="card-setor card-hortifruti">
+                    <h3>Hortifrúti</h3>
+                    <p class="setor-desc">Frutas, legumes e verduras fresquinhos todos os dias para levar mais saúde e
+                        sabor para a sua mesa.</p>
+                    <ul class="lista-precos" aria-label="Tabela de preços do Hortifrúti">
+                        <li><span>Produto Hortifrúti 1</span> <strong>Em breve</strong></li>
+                        <li><span>Produto Hortifrúti 2</span> <strong>Em breve</strong></li>
+                        <li><span>Produto Hortifrúti 3</span> <strong>Em breve</strong></li>
+                    </ul>
+                </article>
+
+                <!-- Card Mercado (Sem preços) -->
+                <article class="card-setor card-mercado">
+                    <h3>Mercado &amp; Mercearia</h3>
+                    <p class="setor-desc">Alimentos básicos, bebidas geladas, produtos de limpeza, higiene pessoal e
+                        tudo o que não pode faltar na despensa da sua família, com aquela praticidade de vizinhança.</p>
+                </article>
+
+                <!-- Card Hidráulica e Elétrica (Sem preços) -->
+                <article class="card-setor card-utilidades">
+                    <h3>Hidráulica &amp; Elétrica</h3>
+                    <p class="setor-desc">Soluções rápidas para pequenos reparos e manutenção do dia a dia: lâmpadas,
+                        fios, tomadas, fitas, conexões, registros e muito mais sem precisar sair do bairro.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="localizacao" class="revelar">
+            <h2>Onde Estamos</h2>
+            <p class="endereco-destaque"><strong>Endereço:</strong> R. Sen. Severo Gomes, 132 - Vila Carlina, Mauá - SP
+            </p>
+            <p class="secao-intro">Toque ou clique no mapa abaixo para traçar a melhor rota até a nossa porta:</p>
+            <iframe
+                title="Mapa interativo mostrando a localização do Mercado Nelsol na Rua Senador Severo Gomes, 132, Vila Carlina, Mauá"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3653.303831663862!2d-46.4873478237843!3d-23.700841666733016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce6a312b39dfa5%3A0xdb41c3165e0c43d6!2sMercado%20Nelsol!5e0!3m2!1spt-BR!2sbr!4v1795697315950!5m2!1spt-BR!2sbr"
+                width="100%" height="420" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+    </main>
+
+    <footer class="revelar">
+        <img src="./assets/img/nelsolfundo.png" alt="Logo Mercado Nelsol" class="footer-logo">
+        <p id="copyright">&copy; 2026 Mercado Nelsol - Todos os direitos reservados.</p>
+        <p class="dev-credito">Desenvolvido por Bruno Garcia</p>
+    </footer>
+
+    <!-- Janela Modal de Compartilhamento -->
+    <div id="modal-compartilhar" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true"
+        aria-labelledby="modal-titulo">
+        <div class="modal-conteudo">
+            <div class="modal-cabecalho">
+                <h3 id="modal-titulo">Compartilhar Mercado Nelsol</h3>
+                <button type="button" id="btn-fechar-modal"
+                    aria-label="Fechar janela de compartilhamento">&times;</button>
+            </div>
+            <p class="modal-descricao">Indique o Mercado Nelsol para seus amigos, vizinhos e familiares:</p>
+            <div class="botoes-redes">
+                <a id="share-whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="btn-rede btn-whatsapp">
+                    Compartilhar no WhatsApp
+                </a>
+                <button type="button" id="share-instagram" class="btn-rede btn-instagram">
+                    Copiar link para Instagram
+                </button>
+                <a id="share-x" href="#" target="_blank" rel="noopener noreferrer" class="btn-rede btn-x">
+                    Compartilhar no X
+                </a>
+            </div>
+            <p id="aviso-copia" class="aviso-copia" role="status" aria-live="polite"></p>
+        </div>
+    </div>
 
     <script src="./assets/js/script.js"></script>
 </body>
